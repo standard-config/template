@@ -2,6 +2,10 @@ autoDedupe: true
 
 autoInstallPeers: false
 
+catalog:
+  oxlint: ^1.98.0
+  tsrs: 7.1.0-rc.4
+
 color: always
 
 gitChecks: false
@@ -13,20 +17,11 @@ minimumReleaseAgeExclude:
   - '@standard-config/*'
 
 overrides:
+  eslint:peer: '-'
   vite-plus>oxfmt: '-'
-  vite-plus>oxlint: latest
-  vite-plus>tsrs: latest
-
-peerDependencyRules:
-  allowAny:
-    - typescript
-  ignoreMissing:
-    - eslint
-    - vitest
+  vite-plus>oxlint: 'catalog:'
+  vite-plus>tsrs: 'catalog:'
 
 strictPeerDependencies: true
 
 trustPolicy: no-downgrade
-
-trustPolicyExclude:
-  - tsrs
