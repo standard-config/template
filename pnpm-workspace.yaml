@@ -3,7 +3,7 @@ autoDedupe: true
 autoInstallPeers: false
 
 catalog:
-  oxlint: ^1.98.0
+  oxlint: ^1.99.0
   tsrs: 7.1.0
 
 color: always
