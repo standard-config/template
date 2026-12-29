@@ -17,8 +17,6 @@ updates:
       vite-plus:
         patterns:
           - '@vitest/coverage-v8'
-          - oxlint
-          - tsrs
           - vite-plus
     cooldown:
       default-days: 1
